@@ -1,0 +1,98 @@
+{
+ "pack": "UK charity, campaigning and labour",
+ "about": "Public job boards, newsletters and organisations for UK campaigning, charity, policy and union roles. Offer these during setup and keep only what fits the person. Replace {query} and {city} with their own terms.",
+ "watch": [
+  {
+   "kind": "board",
+   "name": "CharityJob: {query} ({city})",
+   "url": "https://www.charityjob.co.uk/jobs?keywords={query}&location={city}",
+   "region": "UK",
+   "cadence": "daily",
+   "note": "Often only stale copies come back: if so, web search site:charityjob.co.uk for the same terms. Add one entry per search."
+  },
+  {
+   "kind": "board",
+   "name": "Harris Hill (charity recruiter)",
+   "url": "https://www.harrishill.co.uk/job-results",
+   "region": "UK",
+   "cadence": "daily",
+   "note": "Web search it if the page won't load."
+  },
+  {
+   "kind": "board",
+   "name": "W4MP jobs (Parliament and politics)",
+   "url": "https://www.w4mpjobs.org/SearchJobs.aspx?search=alljobs",
+   "region": "UK",
+   "cadence": "daily",
+   "note": "Jobs working for MPs, parties and campaigning organisations."
+  }
+ ],
+ "liveBoards": [],
+ "orgWatch": [
+  {
+   "name": "Greenpeace UK",
+   "category": "Environment",
+   "careersUrl": "https://jobs.greenpeace.org.uk/",
+   "status": "resolved",
+   "note": "Web search it if the page won't load."
+  },
+  {
+   "name": "Friends of the Earth UK",
+   "category": "Environment",
+   "careersUrl": "https://jobs.friendsoftheearth.uk/vacancies/",
+   "status": "resolved"
+  },
+  {
+   "name": "Liberty",
+   "category": "Civil liberties",
+   "careersUrl": "https://www.libertyhumanrights.org.uk/work-with-us/",
+   "status": "resolved"
+  },
+  {
+   "name": "Good Law Project",
+   "category": "Law and accountability",
+   "careersUrl": "https://goodlawproject.org/about/jobs/",
+   "status": "resolved"
+  },
+  {
+   "name": "TUC",
+   "category": "Unions",
+   "careersUrl": "https://www.tuc.org.uk/jobs",
+   "status": "resolved",
+   "note": "Also lists jobs at member unions."
+  },
+  {
+   "name": "Unite the Union",
+   "category": "Unions",
+   "careersUrl": "https://www.unitetheunion.org/current-vacancies",
+   "status": "resolved"
+  },
+  {
+   "name": "Joseph Rowntree Reform Trust",
+   "category": "Democracy",
+   "careersUrl": "https://www.jrrt.org.uk/about-us/jobs/",
+   "status": "resolved"
+  }
+ ],
+ "bluesky": {
+  "handles": [],
+  "announceAllHandles": []
+ },
+ "emailSuggestions": [
+  {
+   "name": "Campaigning Forum (ECF)",
+   "sender": "ecf@campaigningforum.com",
+   "howToJoin": "Join the Campaigning Forum's mailing list at campaigningforum.com; it carries a weekly jobs roundup."
+  },
+  {
+   "name": "CharityJob alerts",
+   "sender": "",
+   "howToJoin": "Create email alerts on charityjob.co.uk; add the sender address once the first alert arrives."
+  },
+  {
+   "name": "LinkedIn job alerts",
+   "sender": "jobalerts-noreply@linkedin.com",
+   "howToJoin": "Save LinkedIn job searches with daily email alerts."
+  }
+ ]
+}

@@ -2,6 +2,24 @@
 
 Movement Match is only as good as its sources. Mix the four kinds below. Store them in the `config` doc.
 
+## Starter packs
+
+`templates/starter-sources-us.json` and `templates/starter-sources-uk.json` hold public job boards, newsletters and organisations for US and UK progressive, nonprofit and campaigning work. During setup, offer the pack(s) that match the person's places, merge the entries they want into `config` (replace `{query}` placeholders with their own search terms), and drop the rest. Each pack lists newsletters to suggest subscribing to; only add a sender to the email search once they've actually subscribed.
+
+## Adding sources from the dashboard
+
+The Sources tab has an **Add a source** form. It writes straight into `config`:
+
+| Type | Saved as |
+|---|---|
+| Job board or website | `watch[]` entry, `kind: "board"`, `url` |
+| Organisation | `orgWatch[]` entry, `category: "Added by you"`, `tier: "high"`, `status: "resolved-unverified"` (or `"unresolved"` with no link) |
+| Email newsletter or list | `watch[]` entry, `kind: "email"`, `gmail: <sender>` (read in daily-run step 3) |
+| Bluesky account | `watch[]` entry, `kind: "bluesky"`, `handles: [<handle>]` |
+| Search phrase | `watch[]` entry, `kind: "search"`, `query` |
+
+All of them carry `addedBy: "you"`, `addedAt` and a `note` explaining how to read them. The person can remove any source there too.
+
 ## 1. Email (`config.email`)
 
 The cheapest, richest source. Ask the user what they already receive, and suggest:

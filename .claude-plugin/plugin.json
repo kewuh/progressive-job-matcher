@@ -1,6 +1,6 @@
 {
   "name": "movement-match",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Matches people in progressive movements to the right roles: finds jobs every day, checks they're still open, scores them against your experience, and keeps a dashboard and Google Sheet tracker in sync.",
   "license": "MIT",
   "keywords": [

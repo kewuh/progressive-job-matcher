@@ -6,7 +6,7 @@ Movement Match is a free, open-source Claude skill. You give it your past resume
 
 **[Download the skill](https://github.com/kewuh/progressive-job-matcher/raw/main/dist/movement-match-skill.zip)** · [How it works](#how-it-works) · [Install](#install) · [Safety](#built-to-be-safe)
 
-![The Movement Match dashboard: new matches each morning, filtered by location, fit and source](docs/screenshots/dashboard.png)
+![The Today tab: the five best new matches, each with a fit score, why it fits, what to watch out for, and Keep / Pass / Not sure buttons](docs/screenshots/today.png)
 
 ## The problem
 
@@ -24,19 +24,37 @@ You start by giving it your past resumes and cover letters. From them it builds 
 - **Tells you why.** For each role it explains what matches and what doesn't, for example "a direct fit for your union campaign and corporate accountability work" and "watch out: expects regular travel; field-organizing heavy." You can decide in seconds whether to apply.
 - **Helps you pitch.** On request, it suggests which achievements to lead with in your application and how to address the main gap.
 - **Opens doors.** Upload your LinkedIn connections export and it flags jobs at organizations where you already know someone, so you can ask for a warm introduction instead of applying cold.
+- **Learns what works for you.** Nudge any score up or down, keep or pass on roles, and it learns. It also finds your real application outcomes in Gmail (read-only): interviews, rejections, no replies. A small learning model shifts future scores towards the kinds of roles where you actually get interviews, and explains every nudge.
+- **Lets you add sources yourself.** Add a job board, an organization, an email list, a Bluesky account or a search phrase from the dashboard, and the next morning's run picks it up.
 - **Keeps it current.** It confirms each posting is still open, finds the employer's own application link, closes jobs once deadlines pass, and tracks everything in a private dashboard and a Google Sheet, from Suggested to Applied to Interviewing.
 
-### Fit scores and pitch angles
+### Today's five
 
-Every job comes with a fit score, the reasons behind it, and on request a pitch angle tailored to your experience.
+Each morning the Today tab picks the five best new roles. Keep, pass (with a one-tap reason) or skip each one. Every choice can be undone, and the choices teach the scoring model.
 
-![A job card with its fit score, why it fits, what to watch out for, and a pitch angle](docs/screenshots/fit-and-pitch.png)
+### Every job, filtered your way
 
-### Warm introductions
+Search and filter all your matches by your own places, fit, closing date, and whether you know someone there. Adjust any score with the arrows.
 
-The Contacts filter shows only jobs at organizations where you know someone, with each contact's role and a link to their LinkedIn profile.
+![All jobs, filtered to NYC or remote, with score arrows on every row](docs/screenshots/all.png)
 
-![Jobs filtered to organizations where you know someone](docs/screenshots/contacts.png)
+### Where your jobs come from
+
+See which job boards, email lists and organizations send you the most jobs, and the best ones, and add new sources in a couple of clicks.
+
+![The Sources tab: jobs found per source, grouped by job boards, inbox lists, organizations, web searches, LinkedIn and Bluesky](docs/screenshots/sources.png)
+
+### Applications and outcomes
+
+Track roles from shortlist to offer, with gentle nudges to follow up, plus every past application found in your Gmail and what happened to it.
+
+![The Applications tab: stage counts, current applications, and past applications with their outcomes](docs/screenshots/apps.png)
+
+### How it's learning
+
+See exactly what the learning model has picked up, for example "manager roles at small organizations get you interviews; director roles at big institutions don't", and approve any suggested change to your profile.
+
+![The learning tab: what pushes scores up and down, and suggested profile changes](docs/screenshots/learn.png)
 
 ### Tracker sheet
 
@@ -44,7 +62,7 @@ Every job also goes into a Google Sheet. Status, fit and notes you edit in the s
 
 ![The Google Sheet tracker](docs/screenshots/tracker-sheet.png)
 
-*Screenshots are from the author's own setup, which used the working name "Job Scout". Personal details and contacts' names are blurred.*
+*Dashboard screenshots use made-up sample data: the organizations, jobs and person are fictional. The tracker screenshot is from the author's own setup, with details blurred.*
 
 ## Results so far
 
@@ -89,12 +107,13 @@ Or copy `skills/movement-match` into `~/.claude/skills/`.
 Start a chat and say **"Set up Movement Match"**. Claude will:
 
 1. Build your profile from your past resumes and cover letters, plus what you're looking for: roles, levels, places, dealbreakers, and where your odds are best.
-2. Publish your private dashboard.
+2. Publish your private dashboard. Until setup finishes it shows a welcome screen; everything in it is private to your Claude account.
 3. Ask you to make a blank Google Sheet (it only ever writes to that one sheet) and set up the tracker tab.
-4. Help you choose sources: email alerts and listservs, the organizations you'd most like to work for, job sites to watch, Bluesky accounts.
-5. Schedule the daily run.
-6. Optionally, flag jobs where you know someone: upload your LinkedIn data export (Settings & Privacy → Data privacy → Download your data → Connections).
-7. Optionally, set up the LinkedIn scan on your computer.
+4. Help you choose sources, starting from a **starter pack** (US progressive, nonprofit and labor, or UK charity, campaigning and labour): job boards, email newsletters to subscribe to, organizations you'd most like to work for, Bluesky accounts.
+5. Optionally, look back through the last few months of your Gmail (read-only) for past applications and their outcomes, so it learns from your real history from day one.
+6. Schedule the daily run, with a short prompt that always uses the latest version of the skill.
+7. Optionally, flag jobs where you know someone: upload your LinkedIn data export (Settings & Privacy → Data privacy → Download your data → Connections).
+8. Optionally, set up the LinkedIn scan on your computer.
 
 After that, ask **"run my job scan"** any time, or let the schedule do it.
 
@@ -103,12 +122,13 @@ After that, ask **"run my job scan"** any time, or let the schedule do it.
 | Path | What it is |
 |---|---|
 | `skills/movement-match/SKILL.md` | The skill: what Movement Match is, ground rules, data model |
-| `skills/movement-match/references/` | Setup guide, the daily-run prompt, scoring rules, how to find sources, LinkedIn contacts and the LinkedIn scan |
+| `skills/movement-match/references/` | Setup guide, the daily run, scoring rules, the learning model, how to find sources, LinkedIn contacts and the LinkedIn scan |
 | `skills/movement-match/assets/dashboard.html` | The dashboard artifact |
 | `skills/movement-match/scripts/live_boards.py` | Reads Greenhouse, Lever, Ashby, Rippling and UltiPro boards and Bluesky feeds |
 | `skills/movement-match/scripts/contacts.py` | Groups your LinkedIn connections by employer and matches them to your jobs |
+| `skills/movement-match/scripts/fitlearn.py` | The learning model: learns from your score changes, choices and application outcomes (pure Python) |
 | `skills/movement-match/scripts/job_id.py` | The job-id hash shared with the dashboard |
-| `skills/movement-match/templates/` | Example profile and config |
+| `skills/movement-match/templates/` | Example profile and config, and US and UK starter source packs |
 | `.claude-plugin/` | Claude Code plugin and marketplace manifests |
 | `dist/movement-match-skill.zip` | The skill, zipped for upload to Claude |
 

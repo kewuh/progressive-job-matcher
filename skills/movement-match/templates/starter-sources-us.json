@@ -1,0 +1,214 @@
+{
+ "pack": "US progressive, nonprofit and labor",
+ "about": "Public job boards, newsletters and organisations for US campaigning, organizing, advocacy, digital and labor roles. Offer these during setup and keep only what fits the person. Replace {query} with their own search terms.",
+ "watch": [
+  {
+   "kind": "board",
+   "name": "Idealist search: {query}",
+   "url": "https://www.idealist.org/en/jobs?q={query}",
+   "region": "US",
+   "cadence": "daily",
+   "note": "If the page comes back empty, use web search for Idealist listings for the same query instead."
+  },
+  {
+   "kind": "board",
+   "name": "OnPurpose Careers",
+   "url": "https://www.onpurposecareers.org/jobboard",
+   "region": "US",
+   "cadence": "daily",
+   "note": ""
+  },
+  {
+   "kind": "board",
+   "name": "Arena careers",
+   "url": "https://careers.arena.run/jobs",
+   "region": "US",
+   "cadence": "daily",
+   "note": "Progressive campaigns, PACs, unions and movement organisations. Filter to the person's fields."
+  },
+  {
+   "kind": "board",
+   "name": "Matt Lockshin job board",
+   "url": "https://www.mattlockshin.com/job-board",
+   "region": "US",
+   "cadence": "daily",
+   "note": "Progressive politics and advocacy roles."
+  },
+  {
+   "kind": "board",
+   "name": "climate.jobs",
+   "url": "https://climate.jobs/jobs",
+   "region": "US/global",
+   "cadence": "daily",
+   "note": "Filter to advocacy, policy, campaigns and fundraising; skip corporate roles."
+  },
+  {
+   "kind": "board",
+   "name": "80,000 Hours job board",
+   "url": "https://jobs.80000hours.org/",
+   "region": "US/global",
+   "cadence": "daily",
+   "note": "The board is JavaScript-only: rely on its email alerts, or web search it."
+  },
+  {
+   "kind": "board",
+   "name": "Union Jobs Clearinghouse",
+   "url": "https://www.unionjobs.com/",
+   "region": "US",
+   "cadence": "daily",
+   "note": "Read new listings from its Bluesky feed (unionjobs.bsky.social), which announces every post. The site itself often refuses automated reading."
+  }
+ ],
+ "liveBoards": [
+  {
+   "name": "MoveOn",
+   "type": "greenhouse",
+   "slug": "moveonorg"
+  },
+  {
+   "name": "Change.org",
+   "type": "ashby",
+   "slug": "change"
+  },
+  {
+   "name": "The Movement Cooperative",
+   "type": "greenhouse",
+   "slug": "tmc"
+  },
+  {
+   "name": "Indivisible",
+   "type": "rippling",
+   "slug": "indivisible-project-careers"
+  },
+  {
+   "name": "Stand.earth",
+   "type": "rippling",
+   "slug": "standearth"
+  },
+  {
+   "name": "Consumer Reports",
+   "type": "greenhouse",
+   "slug": "consumerreports"
+  },
+  {
+   "name": "SEIU",
+   "type": "ultipro",
+   "base": "https://recruiting.ultipro.com/SER1005SEIU/JobBoard/e131b2ae-a5ce-4fb1-a93c-84c36a485721"
+  }
+ ],
+ "orgWatch": [
+  {
+   "name": "ACLU",
+   "category": "Civil rights",
+   "careersUrl": "https://www.aclu.org/careers/",
+   "status": "resolved"
+  },
+  {
+   "name": "Brennan Center for Justice",
+   "category": "Democracy",
+   "careersUrl": "https://brennancenter.applytojob.com/apply",
+   "status": "resolved"
+  },
+  {
+   "name": "Earthjustice",
+   "category": "Environment",
+   "careersUrl": "https://earthjustice.org/about/jobs",
+   "status": "resolved"
+  },
+  {
+   "name": "350.org",
+   "category": "Climate campaigning",
+   "careersUrl": "https://350.bamboohr.com/careers",
+   "status": "resolved"
+  },
+  {
+   "name": "UltraViolet",
+   "category": "Digital-first advocacy",
+   "careersUrl": "https://ultraviolet.theresumator.com/apply/",
+   "status": "resolved"
+  },
+  {
+   "name": "National Domestic Workers Alliance",
+   "category": "Labor",
+   "careersUrl": "https://ndwa.hrmdirect.com/employment/job-openings.php",
+   "status": "resolved"
+  },
+  {
+   "name": "Communications Workers of America",
+   "category": "Labor",
+   "careersUrl": "https://cwa-union.org/about/careers-cwa",
+   "status": "resolved"
+  },
+  {
+   "name": "Solidarity Center",
+   "category": "Labor",
+   "careersUrl": "https://www.solidaritycenter.org/jobs/",
+   "status": "resolved",
+   "note": "Often refuses automated reading: web search it instead."
+  },
+  {
+   "name": "Popular Democracy",
+   "category": "Community organizing",
+   "careersUrl": "https://centerforpopulardemocracy.applytojob.com/apply",
+   "status": "resolved"
+  },
+  {
+   "name": "Demand Justice",
+   "category": "Democracy",
+   "careersUrl": "https://demandjustice.org/careers/",
+   "status": "resolved"
+  },
+  {
+   "name": "Mozilla",
+   "category": "Tech accountability",
+   "careersUrl": "https://www.mozilla.org/en-US/careers/listings/",
+   "status": "resolved"
+  },
+  {
+   "name": "Wikimedia Foundation",
+   "category": "Open knowledge",
+   "careersUrl": "https://wikimediafoundation.org/jobs/",
+   "status": "resolved"
+  }
+ ],
+ "bluesky": {
+  "handles": [
+   "unionjobs.bsky.social"
+  ],
+  "announceAllHandles": [
+   "unionjobs.bsky.social"
+  ]
+ },
+ "emailSuggestions": [
+  {
+   "name": "LinkedIn job alerts",
+   "sender": "jobalerts-noreply@linkedin.com",
+   "howToJoin": "Save 5–15 LinkedIn job searches with daily email alerts (narrow titles plus a location work best)."
+  },
+  {
+   "name": "Arena digest",
+   "sender": "jobs@arena.run",
+   "howToJoin": "Sign up for Arena's jobs email at arena.run."
+  },
+  {
+   "name": "80,000 Hours alerts",
+   "sender": "alerts@jobs.80000hours.org",
+   "howToJoin": "Create job alerts on jobs.80000hours.org."
+  },
+  {
+   "name": "BHR Digital Rights Careers",
+   "sender": "thebhrgroup@substack.com",
+   "howToJoin": "Subscribe at thebhrgroup.substack.com (monthly; tech, policy and digital-rights roles)."
+  },
+  {
+   "name": "Matt Lockshin's list",
+   "sender": "jobs@mattlockshin.com",
+   "howToJoin": "Sign up at mattlockshin.com."
+  },
+  {
+   "name": "Idealist alerts",
+   "sender": "",
+   "howToJoin": "Save searches on idealist.org with email alerts; add the sender address once the first alert arrives."
+  }
+ ]
+}

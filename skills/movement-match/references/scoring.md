@@ -1,6 +1,8 @@
 # Scoring jobs
 
-Every job gets an honest `fit` from 0 to 100, a one-sentence `why`, and a short `gaps`. Score against the profile's `summary` and `prefs`, not a generic idea of a good job.
+Every job gets an honest score from 0 to 100, a one-sentence `why`, and a short `gaps`. Score against the profile's `summary` and `prefs`, not a generic idea of a good job.
+
+Your score goes in `fitBase`. The learning model (`learning.md`) may nudge it a few points based on the person's own corrections and outcomes; the shown score is `fit`. If the person set a score themself (`fitUser`), that always wins.
 
 ## Fit
 
@@ -24,7 +26,7 @@ Weigh, roughly in this order:
 
 - Default to **expansive**: include every level from coordinator to director, and fixed-term, contract, part-time and consulting roles at organizations they'd like. Never drop a good-mission role just for being junior or lower-paid; say so in gaps.
 - Skip internships and student fellowships (unless prefs ask for them), roles in unrelated fields (pure finance, HR, IT, engineering, admin, unless the profile is in that field), roles the dealbreakers rule out, and clearly closed postings.
-- Organizations the person marked as favorites (`kind: "org"` in watch, or noted in prefs): boost a good role by about 5–10 and say so.
+- Organizations the person marked as favorites (`kind: "org"` in watch, `tier: "high"` in orgWatch, or noted in prefs): boost a good role by about 5–10 and say so.
 
 ## Writing why and gaps
 
